@@ -1,0 +1,1 @@
+# LGPD\nProjeto em conformidade com princípios da LGPD.
